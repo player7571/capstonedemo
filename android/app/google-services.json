@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004872337577",
+    "project_id": "capstonedemo-b138a",
+    "storage_bucket": "capstonedemo-b138a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004872337577:android:739b63a7af8faadc9b81b8",
+        "android_client_info": {
+          "package_name": "com.example.capstonedemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZlorZpvrakxRBAEx7BSozpTd7nC95EPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,1 @@
+export { generateAutobiography } from './generateAutobiography';
